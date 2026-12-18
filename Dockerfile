@@ -1,1 +1,1 @@
-FROM ghcr.io/astral-sh/uv:0.12.10-python3.13-trixie-slim
+FROM ghcr.io/astral-sh/uv:0.14.0-python3.13-trixie-slim
